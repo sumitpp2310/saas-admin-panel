@@ -1,0 +1,40 @@
+{
+  "name": "saasify-backend",
+  "version": "1.0.0",
+  "description": "Multi-tenant SaaS platform backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server-production.js",
+    "dev": "nodemon server.js",
+    "build": "echo 'No build step required for Node.js'",
+    "test": "jest"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^1.41.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "express-validator": "^7.0.1",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "moment": "^2.29.4",
+    "mongoose": "^8.0.3",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^6.9.7",
+    "stripe": "^14.9.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.11"
+  },
+  "keywords": [
+    "saas",
+    "multi-tenant",
+    "nodejs",
+    "express"
+  ],
+  "author": "SaaSify Team",
+  "license": "MIT"
+}
